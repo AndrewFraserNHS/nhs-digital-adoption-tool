@@ -340,8 +340,8 @@ function createAction(
     actionType: template.actionType,
     owner: '',
     timescale: '',
-    // Thriving is ongoing: it starts In Progress and never gets dates.
-    status: template.toScore >= 5 ? 'In Progress' : 'Planned',
+    // Level 5 (Thriving) actions are ongoing: they start In Progress and never get dates.
+    status: template.fromScore >= 5 ? 'In Progress' : 'Planned',
     phase: 1,
     startDate: '',
     dueDate: '',

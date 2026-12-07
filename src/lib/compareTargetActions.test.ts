@@ -25,7 +25,7 @@ describe('analysePeriod target actions', () => {
             action('vision-action:x:1-2:0', 'Planned'),
             action('vision-action:x:1-2:1', 'In Progress', '2020-01-01'),
             action('vision-action:x:1-2:2', 'Completed'),
-            action('vision-action:x:4-5:0', 'In Progress'),
+            action('vision-action:x:5-5:0', 'In Progress'),
             action('vision-action:x:1-2:3', 'Cancelled'),
           ],
         },

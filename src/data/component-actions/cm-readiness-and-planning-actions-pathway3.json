@@ -25,9 +25,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Review the pilot change approach and identify what worked, failed or relied on intensive support.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 0
     },
     {
@@ -37,9 +35,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Analysis & Insight",
       "action": "S Assess leadership capacity and ownership for consistent organisation wide adoption.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 0
     },
     {
@@ -49,9 +45,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Analysis & Insight",
       "action": "S Confirm the principles and priorities that will guide the adoption recovery approach.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 0
     },
     {
@@ -61,9 +55,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Design",
       "action": "S Update the change approach using learning from live use and recovery priorities.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 1
     },
     {
@@ -73,9 +65,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Governance",
       "action": "S Define leadership roles, resources and decision points for each wave.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 1
     },
     {
@@ -85,9 +75,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Design",
       "action": "S Secure leadership agreement to the proposed adoption recovery approach.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 1
     },
     {
@@ -97,9 +85,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Apply the agreed change approach across the next targeted recovery activity.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 2
     },
     {
@@ -109,9 +95,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Ensure leaders provide resources and remove barriers to delivery.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 2
     },
     {
@@ -121,9 +105,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Measurement & Evaluation",
       "action": "S Review progress and decisions through the agreed governance route.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 2
     },
     {
@@ -133,9 +115,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Measurement & Evaluation",
       "action": "S Compare the effectiveness of the change approach across live services and teams.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 3
     },
     {
@@ -145,9 +125,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Measurement & Evaluation",
       "action": "S Address leadership, capacity or coordination gaps affecting delivery.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 3
     },
     {
@@ -157,9 +135,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Use evidence from each wave to strengthen the approach.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 3
     },
     {
@@ -169,9 +145,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Reinforcement",
       "action": "S Embed change leadership responsibilities in routine organisational roles.",
-      "outcomeIds": [
-        "RP_O3"
-      ],
+      "outcomeIds": ["RP_O3"],
       "readinessScore": 4
     },
     {
@@ -181,9 +155,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Analysis & Insight",
       "action": "S Review the approach regularly against outcomes and stakeholder feedback.",
-      "outcomeIds": [
-        "RP_O3"
-      ],
+      "outcomeIds": ["RP_O3"],
       "readinessScore": 4
     },
     {
@@ -193,9 +165,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Use learning from adoption recovery to strengthen future organisational change capability.",
-      "outcomeIds": [
-        "RP_O3"
-      ],
+      "outcomeIds": ["RP_O3"],
       "readinessScore": 4
     },
     {
@@ -205,9 +175,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Review current adoption plans, actions, dependencies, resources and delivery issues.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 0
     },
     {
@@ -217,9 +185,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Identify activities that must be repeated, changed or added for adoption recovery.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 0
     },
     {
@@ -229,9 +195,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Assess the capacity to support the proposed number and pace of targeted recovery activities.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 0
     },
     {
@@ -241,9 +205,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Develop an integrated change plan for each targeted recovery activity.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 1
     },
     {
@@ -253,9 +215,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "S Assign owners, resources, dependencies, risks and completion criteria.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 1
     },
     {
@@ -265,9 +225,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Align change activity with technical, operational and service plans.",
-      "outcomeIds": [
-        "RP_O1"
-      ],
+      "outcomeIds": ["RP_O1"],
       "readinessScore": 1
     },
     {
@@ -277,9 +235,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Deliver the change plan alongside each targeted recovery activity.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 2
     },
     {
@@ -289,9 +245,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Track actions, dependencies, resources and readiness criteria.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 2
     },
     {
@@ -301,9 +255,7 @@
       "lens": "Planning & Risk",
       "category": "Risk Management",
       "action": "S Escalate delays or gaps that place adoption or service delivery at risk.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 2
     },
     {
@@ -313,9 +265,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Review plan performance and learning after each targeted recovery activity.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 3
     },
     {
@@ -325,9 +275,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Update actions, timescales and resources where delivery differs from the plan.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 3
     },
     {
@@ -337,9 +285,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Apply learning before the next live service or team begins.",
-      "outcomeIds": [
-        "RP_O2"
-      ],
+      "outcomeIds": ["RP_O2"],
       "readinessScore": 3
     },
     {
@@ -349,9 +295,7 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Embed repeatable change planning within the standard adoption recovery model.",
-      "outcomeIds": [
-        "RP_O3"
-      ],
+      "outcomeIds": ["RP_O3"],
       "readinessScore": 4
     },
     {
@@ -361,9 +305,7 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Maintain resource and dependency oversight as change support reduces.",
-      "outcomeIds": [
-        "RP_O3"
-      ],
+      "outcomeIds": ["RP_O3"],
       "readinessScore": 4
     },
     {
@@ -373,10 +315,28 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Refine the model using delivery evidence and emerging organisational risks.",
-      "outcomeIds": [
-        "RP_O3"
-      ],
+      "outcomeIds": ["RP_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "cm_readiness-new-1796211731184-g94n7p",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Strategic Direction & Leadership",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "cm_readiness-new-1796211737069-vafh9a",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

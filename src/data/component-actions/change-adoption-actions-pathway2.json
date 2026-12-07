@@ -25,10 +25,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Review pilot evidence on routine use, workflow fit, variation and workarounds.",
-      "outcomeIds": [
-        "CA_O1",
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O1", "CA_O3"],
       "readinessScore": 0
     },
     {
@@ -38,9 +35,7 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "S Identify the conditions required for sustained adoption in other services.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -50,9 +45,7 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "S Confirm operational owners for adoption within each rollout area.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -62,9 +55,7 @@
       "lens": "Process & Sustainment",
       "category": "Design",
       "action": "S Define expected use, minimum process standards and valid local variation.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -74,9 +65,7 @@
       "lens": "Process & Sustainment",
       "category": "Governance",
       "action": "S Agree adoption measures and service-level review arrangements.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -86,9 +75,7 @@
       "lens": "Process & Sustainment",
       "category": "Testing & Validation",
       "action": "S Test the adoption approach with a future rollout area.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -98,9 +85,7 @@
       "lens": "Process & Sustainment",
       "category": "Implementation",
       "action": "S Support teams to apply the new ways of working during rollout.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -110,10 +95,7 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Track routine use, workflow adherence and workarounds from go-live.",
-      "outcomeIds": [
-        "CA_O2",
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O2", "CA_O3"],
       "readinessScore": 2
     },
     {
@@ -123,9 +105,7 @@
       "lens": "Process & Sustainment",
       "category": "Implementation",
       "action": "S Resolve process or support issues that prevent consistent adoption.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -135,9 +115,7 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Compare sustained use and process adherence across rollout areas.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -147,10 +125,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Target improvement where routine use or workflow fit is weaker.",
-      "outcomeIds": [
-        "CA_O2",
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O2", "CA_O3"],
       "readinessScore": 3
     },
     {
@@ -160,9 +135,7 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "S Share practices that support consistent adoption between services.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -172,9 +145,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Embed adoption ownership and monitoring in routine service management.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -184,9 +155,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Maintain support for process changes, new users and emerging issues.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -196,9 +165,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Use operational insight to improve and sustain adoption over time.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -208,9 +175,7 @@
       "lens": "Skills & Behaviour",
       "category": "Implementation",
       "action": "S Review pilot evidence of behaviours linked to meaningful and effective use.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -220,9 +185,7 @@
       "lens": "Skills & Behaviour",
       "category": "Analysis & Insight",
       "action": "S Identify roles or workflows where adoption behaviour was inconsistent.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -232,9 +195,7 @@
       "lens": "Skills & Behaviour",
       "category": "Analysis & Insight",
       "action": "S Confirm the behaviours that will be monitored during wider rollout.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -244,9 +205,7 @@
       "lens": "Skills & Behaviour",
       "category": "Design",
       "action": "S Define expected adoption behaviours for each role and service.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -256,9 +215,7 @@
       "lens": "Skills & Behaviour",
       "category": "Design",
       "action": "S Plan coaching, peer support and reinforcement for each rollout wave.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -268,9 +225,7 @@
       "lens": "Skills & Behaviour",
       "category": "Design",
       "action": "S Test whether the behaviours are practical in future rollout workflows.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -280,9 +235,7 @@
       "lens": "Skills & Behaviour",
       "category": "Implementation",
       "action": "S Observe and support adoption behaviours during live use.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -292,9 +245,7 @@
       "lens": "Skills & Behaviour",
       "category": "Implementation",
       "action": "S Provide coaching where users revert to previous practice or workarounds.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -304,9 +255,7 @@
       "lens": "Skills & Behaviour",
       "category": "Implementation",
       "action": "S Use local champions to reinforce effective behaviours.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -316,9 +265,7 @@
       "lens": "Skills & Behaviour",
       "category": "Measurement & Evaluation",
       "action": "S Compare behaviour and proficiency across roles and rollout areas.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -328,9 +275,7 @@
       "lens": "Skills & Behaviour",
       "category": "Implementation",
       "action": "S Target support where required behaviours are not sustained.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -340,9 +285,7 @@
       "lens": "Skills & Behaviour",
       "category": "Communication",
       "action": "S Share peer examples that demonstrate effective adoption in practice.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -352,9 +295,7 @@
       "lens": "Skills & Behaviour",
       "category": "Reinforcement",
       "action": "S Embed desired behaviours in local standards, supervision and induction.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -364,9 +305,7 @@
       "lens": "Skills & Behaviour",
       "category": "Reinforcement",
       "action": "S Maintain reinforcement through managers, peers and local experts.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -376,9 +315,7 @@
       "lens": "Skills & Behaviour",
       "category": "Implementation",
       "action": "S Use behaviour evidence to guide ongoing improvement and support.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -388,9 +325,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Review pilot adoption data, feedback, barriers and reporting gaps.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -400,9 +335,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Identify the measures and thresholds needed for wider rollout.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -412,9 +345,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Confirm who will review adoption evidence and authorise interventions.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 0
     },
     {
@@ -424,9 +355,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Define adoption measures by service, role, location and rollout wave.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -436,9 +365,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "S Agree thresholds for targeted support, escalation and rollout decisions.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -448,9 +375,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Set up reporting that combines usage data with frontline feedback.",
-      "outcomeIds": [
-        "CA_O1"
-      ],
+      "outcomeIds": ["CA_O1"],
       "readinessScore": 1
     },
     {
@@ -460,9 +385,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Monitor adoption from the start of each rollout wave.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -472,9 +395,7 @@
       "lens": "Planning & Risk",
       "category": "Engagement",
       "action": "S Investigate low or inconsistent adoption using data and local insight.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -484,9 +405,7 @@
       "lens": "Planning & Risk",
       "category": "Engagement",
       "action": "S Record actions, owners and expected improvement for identified gaps.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 2
     },
     {
@@ -496,9 +415,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Compare adoption by service, role, location and rollout wave.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -508,9 +425,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Provide targeted support where adoption or confidence is below expectations.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -520,9 +435,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use adoption evidence to proceed, pause or adapt the next rollout wave.",
-      "outcomeIds": [
-        "CA_O2"
-      ],
+      "outcomeIds": ["CA_O2"],
       "readinessScore": 3
     },
     {
@@ -532,9 +445,7 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Embed adoption reporting within routine performance and governance reviews.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -544,9 +455,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use trend data to identify emerging risks before adoption declines.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
     },
     {
@@ -556,10 +465,38 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Target ongoing improvement using adoption, experience and benefit evidence.",
-      "outcomeIds": [
-        "CA_O3"
-      ],
+      "outcomeIds": ["CA_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "change_adoption-new-1796211296394-k540kn",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Process & Sustainment",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "change_adoption-new-1796211302754-84rxk6",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Skills & Behaviour",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "change_adoption-new-1796211309315-uyoh5n",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

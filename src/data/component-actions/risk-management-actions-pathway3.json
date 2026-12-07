@@ -317,6 +317,26 @@
       "action": "M Use long term evidence to prevent regression and protect benefits.",
       "outcomeIds": ["RM_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "risk_management-new-1796211707697-342i6u",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "risk_management-new-1796211713569-evtw9l",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Process & Sustainment",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

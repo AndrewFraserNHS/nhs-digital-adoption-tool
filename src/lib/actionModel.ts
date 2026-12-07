@@ -148,12 +148,13 @@ export function isNonOutstandingActionStatus(status: string | undefined): boolea
 }
 
 /**
- * True for a library action that takes a component from Adopted to Thriving (generated ids end
- * `:4-5:n`). Thriving is sustained, ongoing work: it is never "complete", so these actions carry
- * no dates, start In Progress and are not counted as target actions.
+ * True for a Level 5 (Thriving) library action: one that sustains a component that is already
+ * Thriving (generated ids end `:5-5:n`). That work is ongoing and never "complete", so these
+ * actions carry no dates, start In Progress and are not counted as target actions. The Adopted to
+ * Thriving actions (`:4-5:n`) are ordinary steps and are not included.
  */
 export function isThrivingActionId(actionId: string | undefined): boolean {
-  return /:4-5:\d+$/.test(actionId || '');
+  return /:5-5:\d+$/.test(actionId || '');
 }
 
 export function isSkippedActionStatus(status: string | undefined): boolean {

@@ -317,6 +317,26 @@
       "action": "M Use stakeholder insight to improve future targeted recovery activities.",
       "outcomeIds": ["SEC_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "stakeholder-new-1796211750376-v4s4cb",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Strategic Direction & Leadership",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "stakeholder-new-1796211756492-5ncel5",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

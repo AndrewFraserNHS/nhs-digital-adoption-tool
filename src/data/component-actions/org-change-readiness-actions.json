@@ -477,6 +477,26 @@
       "action": "M Promote a culture of continuous capability development, preparedness and readiness for change.",
       "outcomeIds": [],
       "readinessScore": 4
+    },
+    {
+      "id": "org_maturity-new-1796210624932-7uvopz",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Strategic Direction & Leadership",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "org_maturity-new-1796210630120-klh21c",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Skills & Behaviour",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

@@ -317,6 +317,26 @@
       "action": "M Use learning from recurring barriers to improve future onboarding.",
       "outcomeIds": ["RES_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "resistance-new-1796211181055-br6gyp",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "resistance-new-1796211187535-sp0mbn",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Skills & Behaviour",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

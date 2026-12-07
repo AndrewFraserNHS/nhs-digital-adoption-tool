@@ -25,9 +25,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Analysis & Insight",
       "action": "S Review how effectively the pilot change network supported adoption.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 0
     },
     {
@@ -37,9 +35,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Analysis & Insight",
       "action": "S Identify gaps in representation across planned rollout services and roles.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 0
     },
     {
@@ -49,9 +45,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Governance",
       "action": "S Confirm senior sponsorship and governance links for the expanded network.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 0
     },
     {
@@ -60,10 +54,8 @@
       "toStatus": "Developing",
       "lens": "Strategic Direction & Leadership",
       "category": "Design",
-      "action": "S Define the network\u2019s responsibilities during each rollout wave.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "action": "S Define the network’s responsibilities during each rollout wave.",
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 1
     },
     {
@@ -73,10 +65,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Engagement",
       "action": "S Recruit representatives from services preparing to adopt the change.",
-      "outcomeIds": [
-        "CN_O1",
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O1", "CN_O2"],
       "readinessScore": 1
     },
     {
@@ -86,9 +75,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Governance",
       "action": "S Agree meeting, reporting and escalation arrangements for the expanded network.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 1
     },
     {
@@ -98,9 +85,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Activate network members before rollout begins in each service.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 2
     },
     {
@@ -110,9 +95,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Communication",
       "action": "S Use the network to share pilot learning and raise local barriers.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 2
     },
     {
@@ -122,9 +105,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Governance",
       "action": "S Connect network insight to rollout planning and governance decisions.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 2
     },
     {
@@ -134,9 +115,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Analysis & Insight",
       "action": "S Review network coverage, participation and influence across rollout areas.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 3
     },
     {
@@ -146,9 +125,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Measurement & Evaluation",
       "action": "S Address services or stakeholder groups that are poorly represented.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 3
     },
     {
@@ -158,9 +135,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Communication",
       "action": "S Share effective network practice and support between rollout areas.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 3
     },
     {
@@ -170,9 +145,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Reinforcement",
       "action": "S Embed the network within business as usual governance and improvement forums.",
-      "outcomeIds": [
-        "CN_O3"
-      ],
+      "outcomeIds": ["CN_O3"],
       "readinessScore": 4
     },
     {
@@ -182,9 +155,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Reinforcement",
       "action": "S Maintain succession, onboarding and support for network members.",
-      "outcomeIds": [
-        "CN_O3"
-      ],
+      "outcomeIds": ["CN_O3"],
       "readinessScore": 4
     },
     {
@@ -194,9 +165,7 @@
       "lens": "Strategic Direction & Leadership",
       "category": "Implementation",
       "action": "S Use network insight to guide future adoption and optimisation activity.",
-      "outcomeIds": [
-        "CN_O3"
-      ],
+      "outcomeIds": ["CN_O3"],
       "readinessScore": 4
     },
     {
@@ -206,9 +175,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Review feedback on the support provided by pilot champions and change agents.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 0
     },
     {
@@ -218,9 +185,7 @@
       "lens": "People Experience & Culture",
       "category": "Analysis & Insight",
       "action": "S Identify trusted representatives for new services, roles and locations.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 0
     },
     {
@@ -230,9 +195,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Clarify the local support and feedback needs in each rollout area.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 0
     },
     {
@@ -242,9 +205,7 @@
       "lens": "People Experience & Culture",
       "category": "Engagement",
       "action": "S Recruit and brief network members from future rollout areas.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 1
     },
     {
@@ -254,9 +215,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Provide practical resources, key messages and clear support expectations.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 1
     },
     {
@@ -266,9 +225,7 @@
       "lens": "People Experience & Culture",
       "category": "Governance",
       "action": "S Agree how members will gather feedback and close the loop locally.",
-      "outcomeIds": [
-        "CN_O1"
-      ],
+      "outcomeIds": ["CN_O1"],
       "readinessScore": 1
     },
     {
@@ -278,9 +235,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Provide peer support through network members during each rollout wave.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 2
     },
     {
@@ -290,9 +245,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Use the network to gather concerns, ideas and examples of good practice.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 2
     },
     {
@@ -302,9 +255,7 @@
       "lens": "People Experience & Culture",
       "category": "Engagement",
       "action": "S Ensure local feedback is acknowledged, escalated and acted on.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 2
     },
     {
@@ -314,9 +265,7 @@
       "lens": "People Experience & Culture",
       "category": "Measurement & Evaluation",
       "action": "S Monitor whether stakeholders know and have confidence in their network representatives.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 3
     },
     {
@@ -326,9 +275,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Provide additional support where network activity is inconsistent.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 3
     },
     {
@@ -338,9 +285,7 @@
       "lens": "People Experience & Culture",
       "category": "Communication",
       "action": "S Share successful peer support approaches across services.",
-      "outcomeIds": [
-        "CN_O2"
-      ],
+      "outcomeIds": ["CN_O2"],
       "readinessScore": 3
     },
     {
@@ -350,9 +295,7 @@
       "lens": "People Experience & Culture",
       "category": "Reinforcement",
       "action": "S Maintain the network as a trusted route for feedback and peer learning.",
-      "outcomeIds": [
-        "CN_O3"
-      ],
+      "outcomeIds": ["CN_O3"],
       "readinessScore": 4
     },
     {
@@ -362,9 +305,7 @@
       "lens": "People Experience & Culture",
       "category": "Design",
       "action": "S Recognise network contributions and develop new local capability.",
-      "outcomeIds": [
-        "CN_O3"
-      ],
+      "outcomeIds": ["CN_O3"],
       "readinessScore": 4
     },
     {
@@ -374,10 +315,28 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Use network insight to improve the experience of future rollout teams.",
-      "outcomeIds": [
-        "CN_O3"
-      ],
+      "outcomeIds": ["CN_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "change_network-new-1796211005196-rjyr8f",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Strategic Direction & Leadership",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "change_network-new-1796211021956-jquqqo",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

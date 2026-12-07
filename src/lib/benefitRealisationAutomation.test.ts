@@ -33,4 +33,29 @@ describe('syncBenefitRealisationDerivedContent', () => {
     );
     expect(nextStore.currentDraft.benefits).toBeUndefined();
   });
+
+  it('SHOULD seed Level 5 sustain actions In Progress with no dates WHERE Benefit Realisation is synced', () => {
+    // arrange
+    const store = initializeStore({
+      currentDraft: {
+        benefit_realisation: {
+          'Planning and Risk': { score: 0, rationale: '', evidence: '', actions: [] },
+          'Process and Sustainment': { score: 0, rationale: '', evidence: '', actions: [] },
+        },
+      },
+      objectives: {},
+    });
+
+    // act
+    const nextStore = syncBenefitRealisationDerivedContent(store);
+    const levelFive = nextStore.currentDraft.benefit_realisation['Planning and Risk'].actions.filter(
+      (action) => action.readinessScore === 5
+    );
+
+    // assert
+    expect(levelFive.length).toBeGreaterThan(0);
+    expect(levelFive.every((action) => action.status === 'In Progress')).toBe(true);
+    expect(levelFive.every((action) => !action.startDate && !action.dueDate)).toBe(true);
+    expect(levelFive.every((action) => /:5-5:\d+$/.test(action.id))).toBe(true);
+  });
 });

@@ -437,6 +437,26 @@
       "action": "S Promote continuous improvement and ongoing enhancement of adopted ways of working.",
       "outcomeIds": ["REINF_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "reinforcement-new-1796210606523-yzrjo9",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "reinforcement-new-1796210612524-dccwib",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Process & Sustainment",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

@@ -21,9 +21,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Recognise the importance of benefits realisation as part of successful change delivery.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -33,9 +31,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Begin discussions with sponsors and leaders about the expected value of the change.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -45,9 +41,7 @@
       "lens": "Planning & Risk",
       "category": "Engagement",
       "action": "M Engage key stakeholders to explore potential organisational and stakeholder benefits.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -57,9 +51,7 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "M Capture initial ideas regarding expected benefits and possible disbenefits.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -69,9 +61,7 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "M Identify stakeholder groups likely to experience benefits from the change.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -81,9 +71,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "M Gain initial leadership support for benefits identification and management activities.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -93,9 +81,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Review available evidence that may indicate potential benefits.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -105,9 +91,7 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "S Begin raising awareness that benefits will need to be defined, measured and realised.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 0
     },
     {
@@ -117,9 +101,7 @@
       "lens": "Planning & Risk",
       "category": "Engagement",
       "action": "S Facilitate structured benefits workshops with sponsors, leaders and subject matter experts.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -129,9 +111,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "M Document and categorise expected organisational, operational, financial and user benefits.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -141,9 +121,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "M Document likely disbenefits and trade-offs associated with the change.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -153,9 +131,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "M Develop measurable benefit statements and draft success criteria for priority benefits.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -165,9 +141,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "M Identify proposed benefit owners and establish accountability for benefit realisation.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -177,9 +151,7 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "M Develop stakeholder-specific ‘What’s in it for me?’ (WIIFM) benefit statements.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -189,9 +161,7 @@
       "lens": "Process & Sustainment",
       "category": "Engagement",
       "action": "S Validate with stakeholders which benefits are most important and meaningful to them.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -201,9 +171,7 @@
       "lens": "Process & Sustainment",
       "category": "Testing & Validation",
       "action": "S Review and validate draft benefits with stakeholders and sponsors.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -213,9 +181,7 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "S Assess differences in expected value across stakeholder groups and business areas.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -225,9 +191,7 @@
       "lens": "Process & Sustainment",
       "category": "Design",
       "action": "S Refine benefit definitions, ownership and measures using stakeholder feedback.",
-      "outcomeIds": [
-        "BEN_O1"
-      ],
+      "outcomeIds": ["BEN_O1"],
       "readinessScore": 1
     },
     {
@@ -237,10 +201,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "M Obtain approval and baseline the benefits realisation approach.",
-      "outcomeIds": [
-        "BEN_O1",
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O1", "BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -250,9 +211,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "M Define measures, KPIs and reporting arrangements for each benefit and record this in the benefits register.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -262,9 +221,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "M Establish baseline measures against which benefits can be assessed and include in the business case.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -274,9 +231,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "M Develop a benefits realisation plan including ownership, timelines and reporting.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -286,9 +241,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "M Integrate benefits tracking into governance and programme reporting.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -298,9 +251,7 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "M Use stakeholder-facing benefit messages (WIIFM benefits) to build support and momentum.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -310,9 +261,7 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "S Communicate expected benefits and success measures to stakeholders.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -322,10 +271,7 @@
       "lens": "Process & Sustainment",
       "category": "Engagement",
       "action": "S Gather stakeholder feedback on benefit assumptions and expectations.",
-      "outcomeIds": [
-        "BEN_O1",
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O1", "BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -335,9 +281,7 @@
       "lens": "Process & Sustainment",
       "category": "Testing & Validation",
       "action": "S Validate that benefit measures are meaningful and understood by stakeholders.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     },
     {
@@ -347,9 +291,7 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Monitor stakeholder confidence in the expected benefits.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 2
     }
   ]

@@ -113,8 +113,12 @@ describe('syncVisionDerivedContent', () => {
 
     // act
     const nextStore = syncVisionDerivedContent(store);
-    const allActionTexts = Object.values(nextStore.currentDraft.vision || {}).flatMap((entry) =>
-      entry.actions.map((action) => action.text.trim().replace(/\s+/g, ' ').toLowerCase())
+    // the same Level 5 sentence is deliberately repeated once per lens, so key by lens and text
+    const allActionTexts = Object.entries(nextStore.currentDraft.vision || {}).flatMap(
+      ([lens, entry]) =>
+        entry.actions.map(
+          (action) => `${lens}|${action.text.trim().replace(/\s+/g, ' ').toLowerCase()}`
+        )
     );
     const allObjectiveTexts = (nextStore.objectives.vision || []).map((objective) =>
       objective.text.trim().replace(/\s+/g, ' ').toLowerCase()

@@ -21,10 +21,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "M Track benefit performance against agreed KPI's, measures and targets.",
-      "outcomeIds": [
-        "BEN_O2",
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O2", "BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -34,10 +31,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "S Review realised, unrealised and unexpected benefits through governance forums.",
-      "outcomeIds": [
-        "BEN_O2",
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O2", "BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -47,9 +41,7 @@
       "lens": "Planning & Risk",
       "category": "Risk Management",
       "action": "M Identify risks to benefits realisation and agree mitigation actions.",
-      "outcomeIds": [
-        "BEN_O2"
-      ],
+      "outcomeIds": ["BEN_O2"],
       "readinessScore": 3
     },
     {
@@ -59,9 +51,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "M Assess whether expected benefits are being achieved and if not, why.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -71,10 +61,7 @@
       "lens": "Planning & Risk",
       "category": "Dependency Management",
       "action": "S Manage dependencies that affect benefit realisation (RAID log).",
-      "outcomeIds": [
-        "BEN_O2",
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O2", "BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -83,10 +70,8 @@
       "toStatus": "Adopted",
       "lens": "Process & Sustainment",
       "category": "Communication",
-      "action": "S Share evidence of realised benefits and unintentional consequences with stakeholders.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "action": "S Share evidence of benefits achieved and any unintended impacts.",
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -96,10 +81,7 @@
       "lens": "Process & Sustainment",
       "category": "Engagement",
       "action": "S Use stakeholder insight to understand barriers to achieving benefits.",
-      "outcomeIds": [
-        "BEN_O2",
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O2", "BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -108,10 +90,8 @@
       "toStatus": "Adopted",
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
-      "action": "S Monitor stakeholder perceptions of realised benefits and improvement.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "action": "S Ask stakeholders whether they are seeing the expected improvements.",
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -120,10 +100,8 @@
       "toStatus": "Adopted",
       "lens": "Process & Sustainment",
       "category": "Communication",
-      "action": "M Use WIIFM benefit stories and examples to reinforce adoption.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "action": "M Share real examples of how the change is helping people to encourage continued use.",
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -133,9 +111,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Recognise teams and individuals contributing to benefit realisation.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 3
     },
     {
@@ -145,9 +121,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "M Continuously monitor long-term benefit realisation.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -157,9 +131,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "S Embed benefits management into normal business and adoption management processes.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -169,9 +141,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Refine benefit measures and approaches using organisational learning.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -180,10 +150,8 @@
       "toStatus": "Thriving",
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
-      "action": "S Use benefit evidence to inform future investment and change decisions.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "action": "S Use evidence of achieved benefits to guide future changes and investment.",
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -192,10 +160,8 @@
       "toStatus": "Thriving",
       "lens": "Planning & Risk",
       "category": "Dependency Management",
-      "action": "S Maintain management of long-term dependencies affecting realised benefits.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "action": "S Keep track of ongoing dependencies that could affect benefits.",
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -205,9 +171,7 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "M Promote a culture of continuous benefits realisation and adoption.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -217,9 +181,7 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "S Regularly communicate realised benefits and improvement outcomes.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -229,9 +191,7 @@
       "lens": "Process & Sustainment",
       "category": "Engagement",
       "action": "S Use stakeholder feedback to identify opportunities for further benefits realisation.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -241,9 +201,7 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Measure ongoing stakeholder perception of benefit delivered by the change.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
     },
     {
@@ -252,11 +210,29 @@
       "toStatus": "Thriving",
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
-      "action": "S Use success stories and achievements to sustain belief in the value of the change.",
-      "outcomeIds": [
-        "BEN_O3"
-      ],
+      "action": "S Share success stories to show why continuing the change matters.",
+      "outcomeIds": ["BEN_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "benefits-new-1796210369465-17i99x",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Process & Sustainment",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "benefits-new-1796210377652-867bxi",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

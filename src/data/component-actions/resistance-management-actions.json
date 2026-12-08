@@ -457,6 +457,26 @@
       "action": "S Embed resistance management disciplines into organisational change delivery standards.",
       "outcomeIds": ["RES_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "resistance-new-1796210479364-n6c76a",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "resistance-new-1796210485052-79pbyb",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Skills & Behaviour",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

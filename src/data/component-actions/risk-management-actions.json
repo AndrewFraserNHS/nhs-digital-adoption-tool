@@ -487,6 +487,26 @@
       "action": "S Continuously improve risk management processes using lessons learned and organisational insight.",
       "outcomeIds": ["RM_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "risk_management-new-1796210420100-bo08z6",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "risk_management-new-1796210426092-kmkq8g",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Process & Sustainment",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

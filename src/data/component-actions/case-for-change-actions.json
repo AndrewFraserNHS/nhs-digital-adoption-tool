@@ -517,6 +517,26 @@
       "action": "M Embed the case for change in programme governance, reporting and decision-making processes.",
       "outcomeIds": ["CFC_O3"],
       "readinessScore": 3
+    },
+    {
+      "id": "case_for_change-new-1796210248596-5kd29v",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Strategic Direction & Leadership",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "case_for_change-new-1796210257384-j46uel",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

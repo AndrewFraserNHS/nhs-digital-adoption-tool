@@ -1,3 +1,15 @@
+import benefitManagementRaw from '@data/action-library-v2/benefit-management-actions.json';
+import benefitManagementRawP2 from '@data/action-library-v2/benefit-management-actions-pathway2.json';
+import benefitManagementRawP3 from '@data/action-library-v2/benefit-management-actions-pathway3.json';
+import benefitRealisationRaw from '@data/action-library-v2/benefit-realisation-actions.json';
+import benefitRealisationRawP2 from '@data/action-library-v2/benefit-realisation-actions-pathway2.json';
+import benefitRealisationRawP3 from '@data/action-library-v2/benefit-realisation-actions-pathway3.json';
+import {
+  COMPONENTS_BY_VERSION,
+  LIBRARY_COMPONENTS,
+  type PhaseVersion,
+  V2_PHASE_NAMES,
+} from '@data/action-library-v2/phases';
 import benefitsRaw from '@data/component-actions/benefits-actions.json';
 import benefitsRawP2 from '@data/component-actions/benefits-actions-pathway2.json';
 import benefitsRawP3 from '@data/component-actions/benefits-actions-pathway3.json';
@@ -49,7 +61,6 @@ import transferBauRawP3 from '@data/component-actions/transfer-to-bau-actions-pa
 import visionRaw from '@data/component-actions/vision-actions.json';
 import visionRawP2 from '@data/component-actions/vision-actions-pathway2.json';
 import visionRawP3 from '@data/component-actions/vision-actions-pathway3.json';
-import { ASSESSMENT_COMPONENTS } from '@data/components';
 import { type CstPathwayKey, OVERARCHING_PHASES, PATHWAY_OPTIONS } from '@data/cst';
 import { type ActionPriority, moscowLetterForPriority, parseMoscowPrefix } from '@lib/moscow';
 import { load, save } from '@lib/storage';
@@ -110,6 +121,8 @@ const RAW_SOURCES_BY_PATHWAY: Record<CstPathwayKey, Record<string, unknown>> = {
     sponsorship: sponsorshipRaw,
     change_network: changeNetworkRaw,
     benefits: benefitsRaw,
+    benefit_management: benefitManagementRaw,
+    benefit_realisation: benefitRealisationRaw,
     change_impact: changeImpactRaw,
     risk_management: riskManagementRaw,
     cm_readiness: cmReadinessRaw,
@@ -129,6 +142,8 @@ const RAW_SOURCES_BY_PATHWAY: Record<CstPathwayKey, Record<string, unknown>> = {
     sponsorship: sponsorshipRawP2,
     change_network: changeNetworkRawP2,
     benefits: benefitsRawP2,
+    benefit_management: benefitManagementRawP2,
+    benefit_realisation: benefitRealisationRawP2,
     change_impact: changeImpactRawP2,
     risk_management: riskManagementRawP2,
     cm_readiness: cmReadinessRawP2,
@@ -148,6 +163,8 @@ const RAW_SOURCES_BY_PATHWAY: Record<CstPathwayKey, Record<string, unknown>> = {
     sponsorship: sponsorshipRawP3,
     change_network: changeNetworkRawP3,
     benefits: benefitsRawP3,
+    benefit_management: benefitManagementRawP3,
+    benefit_realisation: benefitRealisationRawP3,
     change_impact: changeImpactRawP3,
     risk_management: riskManagementRawP3,
     cm_readiness: cmReadinessRawP3,
@@ -188,6 +205,7 @@ interface PathwayReviewState {
 
 interface ReviewState {
   reviewerName: string;
+  phaseVersion: PhaseVersion;
   pathways: Record<CstPathwayKey, PathwayReviewState>;
 }
 
@@ -221,7 +239,7 @@ function createId(): string {
 
 function bandFromStatus(status: string | undefined): number {
   const index = BAND_LABELS.indexOf((status || '') as (typeof BAND_LABELS)[number]);
-  return index >= 0 ? Math.min(index, 4) : 0;
+  return index >= 0 ? index : 0;
 }
 
 /**
@@ -250,7 +268,7 @@ function parseActionsFromRaw(rawActions: unknown, componentId: string): LibraryA
         description: text,
         band:
           typeof action.readinessScore === 'number' && Number.isFinite(action.readinessScore)
-            ? Math.max(0, Math.min(4, Math.round(action.readinessScore)))
+            ? Math.max(0, Math.min(5, Math.round(action.readinessScore)))
             : bandFromStatus(action.fromStatus),
         lens: normalizeLensName(action.lens || ''),
         category: action.category || '',
@@ -270,7 +288,7 @@ function buildDefaultComponentData(
     .filter((outcome): outcome is Required<RawOutcome> => Boolean(outcome?.id && outcome?.name))
     .map((outcome) => ({ id: outcome.id, name: outcome.name }));
 
-  const component = ASSESSMENT_COMPONENTS.find((candidate) => candidate.id === componentId);
+  const component = LIBRARY_COMPONENTS.find((candidate) => candidate.id === componentId);
 
   return {
     componentMetaId: raw.component?.id || componentId.toUpperCase(),
@@ -286,7 +304,7 @@ const DEFAULT_COMPONENTS_BY_PATHWAY: Record<
 > = PATHWAY_KEYS.reduce(
   (byPathway, pathway) => {
     const rawSources = RAW_SOURCES_BY_PATHWAY[pathway];
-    byPathway[pathway] = ASSESSMENT_COMPONENTS.reduce(
+    byPathway[pathway] = LIBRARY_COMPONENTS.reduce(
       (map, component) => {
         map[component.id] = buildDefaultComponentData(component.id, rawSources);
         return map;
@@ -333,7 +351,7 @@ function normalisePathwayState(raw: unknown, pathway: CstPathwayKey): PathwayRev
   ) as Record<string, unknown>;
 
   const components: Record<string, ComponentActionsData> = {};
-  ASSESSMENT_COMPONENTS.forEach((component) => {
+  LIBRARY_COMPONENTS.forEach((component) => {
     components[component.id] = normaliseComponentData(
       rawComponents[component.id],
       component.id,
@@ -346,6 +364,23 @@ function normalisePathwayState(raw: unknown, pathway: CstPathwayKey): PathwayRev
       ? value.reviewedComponentIds.filter((id): id is string => typeof id === 'string')
       : [],
     components,
+  };
+}
+
+/**
+ * A file exported where the split is already built in uses `benefits` for Benefit Management and
+ * has no `benefit_management` entry, so move it across rather than loading it as v1 Benefits.
+ */
+function adaptSplitExport(rawPathway: unknown): { pathway: unknown; isSplit: boolean } {
+  const value = rawPathway as { components?: Record<string, unknown> } | undefined;
+  const components = value?.components;
+  if (!components?.benefit_realisation || components.benefit_management) {
+    return { pathway: rawPathway, isSplit: false };
+  }
+  const { benefits, ...rest } = components;
+  return {
+    pathway: { ...value, components: { ...rest, benefit_management: benefits } },
+    isSplit: true,
   };
 }
 
@@ -368,9 +403,12 @@ function normaliseState(parsed: unknown): ReviewState {
         }
   ) as Record<string, unknown>;
 
+  let hasSplitExport = false;
   const pathways = PATHWAY_KEYS.reduce(
     (map, pathway) => {
-      map[pathway] = normalisePathwayState(rawPathways[pathway], pathway);
+      const adapted = adaptSplitExport(rawPathways[pathway]);
+      hasSplitExport = hasSplitExport || adapted.isSplit;
+      map[pathway] = normalisePathwayState(adapted.pathway, pathway);
       return map;
     },
     {} as Record<CstPathwayKey, PathwayReviewState>
@@ -378,6 +416,7 @@ function normaliseState(parsed: unknown): ReviewState {
 
   return {
     reviewerName: typeof value.reviewerName === 'string' ? value.reviewerName : '',
+    phaseVersion: value.phaseVersion === 'v2' || hasSplitExport ? 'v2' : 'v1',
     pathways,
   };
 }
@@ -467,7 +506,7 @@ function buildExportPayload(state: ReviewState) {
   PATHWAY_KEYS.forEach((pathway) => {
     const pathwayState = state.pathways[pathway];
     const components: Record<string, unknown> = {};
-    ASSESSMENT_COMPONENTS.forEach((component) => {
+    LIBRARY_COMPONENTS.forEach((component) => {
       const data = pathwayState.components[component.id];
       components[component.id] = {
         component: { id: data.componentMetaId, name: data.componentName },
@@ -483,6 +522,7 @@ function buildExportPayload(state: ReviewState) {
   return {
     exportedAt: new Date().toISOString(),
     reviewerName: state.reviewerName,
+    phaseVersion: state.phaseVersion,
     pathways,
   };
 }
@@ -725,9 +765,8 @@ function OutcomeRow({
 export default function ActionLibraryReviewApp(): JSX.Element {
   const [state, setState] = useState<ReviewState>(() => readStoredState());
   const [selectedPathway, setSelectedPathway] = useState<CstPathwayKey>('pathway-1');
-  const [selectedComponentId, setSelectedComponentId] = useState<string>(
-    ASSESSMENT_COMPONENTS[0].id
-  );
+  const [selectedComponentId, setSelectedComponentId] = useState<string>(LIBRARY_COMPONENTS[0].id);
+  const versionComponents = COMPONENTS_BY_VERSION[state.phaseVersion];
   const [openBand, setOpenBand] = useState<number | null>(0);
   const [filterText, setFilterText] = useState('');
   const [importError, setImportError] = useState<string | null>(null);
@@ -744,20 +783,20 @@ export default function ActionLibraryReviewApp(): JSX.Element {
   }, [selectedComponentId, selectedPathway]);
 
   const componentsByPhase = useMemo(() => {
-    const map: Record<number, typeof ASSESSMENT_COMPONENTS> = {};
-    ASSESSMENT_COMPONENTS.forEach((component) => {
+    const map: Record<number, typeof versionComponents> = {};
+    versionComponents.forEach((component) => {
       map[component.phase] = map[component.phase] || [];
       map[component.phase].push(component);
     });
     return map;
-  }, []);
+  }, [versionComponents]);
 
   const pathwayState = state.pathways[selectedPathway];
   const defaultComponents = DEFAULT_COMPONENTS_BY_PATHWAY[selectedPathway];
 
   const editedCounts = useMemo(() => {
     const counts: Record<string, number> = {};
-    ASSESSMENT_COMPONENTS.forEach((component) => {
+    LIBRARY_COMPONENTS.forEach((component) => {
       const current = pathwayState.components[component.id];
       const original = defaultComponents[component.id];
       const editedActions = current.actions.filter((action) => {
@@ -781,7 +820,7 @@ export default function ActionLibraryReviewApp(): JSX.Element {
     return counts;
   }, [pathwayState.components, defaultComponents]);
 
-  const selectedComponent = ASSESSMENT_COMPONENTS.find((c) => c.id === selectedComponentId);
+  const selectedComponent = versionComponents.find((c) => c.id === selectedComponentId);
   const selectedData = pathwayState.components[selectedComponentId];
   const originalData = defaultComponents[selectedComponentId];
 
@@ -944,6 +983,15 @@ export default function ActionLibraryReviewApp(): JSX.Element {
     }));
   };
 
+  const changePhaseVersion = (phaseVersion: PhaseVersion) => {
+    setState((current) => ({ ...current, phaseVersion }));
+    if (!COMPONENTS_BY_VERSION[phaseVersion].some((c) => c.id === selectedComponentId)) {
+      // only the benefits components differ between versions
+      setSelectedComponentId(phaseVersion === 'v2' ? 'benefit_management' : 'benefits');
+      setFilterText('');
+    }
+  };
+
   const handleExport = () => {
     const namePart = (state.reviewerName || 'export').trim().replace(/\s+/g, '_') || 'export';
     downloadFile(
@@ -966,7 +1014,11 @@ export default function ActionLibraryReviewApp(): JSX.Element {
     try {
       const text = await file.text();
       const parsed = JSON.parse(text);
-      setState(normaliseState(parsed));
+      const imported = normaliseState(parsed);
+      setState(imported);
+      if (!COMPONENTS_BY_VERSION[imported.phaseVersion].some((c) => c.id === selectedComponentId)) {
+        setSelectedComponentId(LIBRARY_COMPONENTS[0].id);
+      }
       setImportError(null);
     } catch {
       setImportError('Unable to import this file. Please check it is a valid review export.');
@@ -1020,6 +1072,27 @@ export default function ActionLibraryReviewApp(): JSX.Element {
           >
             Import JSON
           </button>
+          <div
+            className="inline-flex rounded-md border border-slate-300 bg-white p-1"
+            role="group"
+            aria-label="Select phase structure"
+          >
+            {(['v1', 'v2'] as const).map((version) => (
+              <button
+                key={version}
+                type="button"
+                onClick={() => changePhaseVersion(version)}
+                aria-pressed={state.phaseVersion === version}
+                className={`rounded px-3 py-1 text-sm font-medium transition-colors ${
+                  state.phaseVersion === version
+                    ? 'bg-[#005eb8] text-white'
+                    : 'text-slate-600 hover:bg-slate-100'
+                }`}
+              >
+                {version} phases
+              </button>
+            ))}
+          </div>
           <button
             type="button"
             onClick={handleExport}
@@ -1090,6 +1163,7 @@ export default function ActionLibraryReviewApp(): JSX.Element {
               <div key={phase}>
                 <h3 className="mb-1.5 text-xs font-bold uppercase tracking-wide text-slate-500">
                   Phase {phase}
+                  {state.phaseVersion === 'v2' ? ` · ${V2_PHASE_NAMES[phase]}` : ''}
                 </h3>
                 <div className="space-y-1">
                   {componentsByPhase[phase].map((component) => {

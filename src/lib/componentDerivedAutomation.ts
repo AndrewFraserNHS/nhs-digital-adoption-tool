@@ -340,7 +340,8 @@ function createAction(
     actionType: template.actionType,
     owner: '',
     timescale: '',
-    status: 'Planned',
+    // Level 5 (Thriving) actions sustain a component, so they are ongoing from the start
+    status: template.fromScore >= 5 ? 'In Progress' : 'Planned',
     phase: 1,
     startDate: '',
     dueDate: '',

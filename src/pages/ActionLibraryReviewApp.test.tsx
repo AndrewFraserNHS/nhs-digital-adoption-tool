@@ -184,4 +184,32 @@ describe('ActionLibraryReviewApp', () => {
     // assert
     expect(screen.queryByText('⚠ rework')).not.toBeInTheDocument();
   });
+
+  it('SHOULD split Benefits and regroup phases WHEN v2 phases is selected', () => {
+    // arrange
+    render(<ActionLibraryReviewApp />);
+    fireEvent.click(screen.getByRole('button', { name: 'Benefits' }));
+
+    // act
+    fireEvent.click(screen.getByRole('button', { name: 'v2 phases' }));
+
+    // assert
+    expect(screen.getByRole('heading', { name: 'Benefit Management' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Benefit Realisation' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Benefits' })).not.toBeInTheDocument();
+    expect(screen.getByText(/Realise Value/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Level 3 .*\(0\)/ })).toBeInTheDocument();
+  });
+
+  it('SHOULD keep Level 5 actions at Level 5 WHERE Benefit Realisation is shown', () => {
+    // arrange
+    render(<ActionLibraryReviewApp />);
+    fireEvent.click(screen.getByRole('button', { name: 'v2 phases' }));
+
+    // act
+    fireEvent.click(screen.getByRole('button', { name: 'Benefit Realisation' }));
+
+    // assert
+    expect(screen.getByRole('button', { name: /Level 5 .*\(2\)/ })).toBeInTheDocument();
+  });
 });

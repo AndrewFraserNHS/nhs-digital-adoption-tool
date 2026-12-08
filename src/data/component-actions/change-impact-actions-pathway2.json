@@ -25,10 +25,7 @@
       "lens": "People Experience & Culture",
       "category": "Measurement & Evaluation",
       "action": "S Compare the pilot impact assessment with what stakeholders experienced in practice.",
-      "outcomeIds": [
-        "CI_O1",
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O1", "CI_O2"],
       "readinessScore": 0
     },
     {
@@ -38,9 +35,7 @@
       "lens": "People Experience & Culture",
       "category": "Analysis & Insight",
       "action": "S Identify impacts that were missed, underestimated or different between roles.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 0
     },
     {
@@ -50,9 +45,7 @@
       "lens": "People Experience & Culture",
       "category": "Analysis & Insight",
       "action": "S Gather input from services preparing to join the rollout.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 0
     },
     {
@@ -62,9 +55,7 @@
       "lens": "People Experience & Culture",
       "category": "Design",
       "action": "S Update the impact assessment for each role, service and local context.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 1
     },
     {
@@ -74,9 +65,7 @@
       "lens": "People Experience & Culture",
       "category": "Design",
       "action": "S Define support actions for workload, responsibilities, confidence and culture.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 1
     },
     {
@@ -86,9 +75,7 @@
       "lens": "People Experience & Culture",
       "category": "Testing & Validation",
       "action": "S Validate the updated impacts with affected stakeholders and local leaders.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 1
     },
     {
@@ -98,9 +85,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Deliver the agreed support actions before and during each rollout wave.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 2
     },
     {
@@ -110,9 +95,7 @@
       "lens": "People Experience & Culture",
       "category": "Communication",
       "action": "S Explain role and workflow impacts clearly to affected teams.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 2
     },
     {
@@ -122,9 +105,7 @@
       "lens": "People Experience & Culture",
       "category": "Measurement & Evaluation",
       "action": "S Track new or changing impacts as stakeholders begin using the product.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 2
     },
     {
@@ -134,9 +115,7 @@
       "lens": "People Experience & Culture",
       "category": "Measurement & Evaluation",
       "action": "S Review whether support is addressing the identified stakeholder impacts.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 3
     },
     {
@@ -146,9 +125,7 @@
       "lens": "People Experience & Culture",
       "category": "Measurement & Evaluation",
       "action": "S Adapt actions where experience varies between teams or roles.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 3
     },
     {
@@ -158,9 +135,7 @@
       "lens": "People Experience & Culture",
       "category": "Communication",
       "action": "S Share learning to help other services prepare for similar impacts.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 3
     },
     {
@@ -170,9 +145,7 @@
       "lens": "People Experience & Culture",
       "category": "Reinforcement",
       "action": "S Embed ongoing impact review into change governance.",
-      "outcomeIds": [
-        "CI_O3"
-      ],
+      "outcomeIds": ["CI_O3"],
       "readinessScore": 4
     },
     {
@@ -182,9 +155,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Use stakeholder feedback to identify emerging impacts early.",
-      "outcomeIds": [
-        "CI_O3"
-      ],
+      "outcomeIds": ["CI_O3"],
       "readinessScore": 4
     },
     {
@@ -194,9 +165,7 @@
       "lens": "People Experience & Culture",
       "category": "Implementation",
       "action": "S Update support arrangements as roles, services and ways of working evolve.",
-      "outcomeIds": [
-        "CI_O3"
-      ],
+      "outcomeIds": ["CI_O3"],
       "readinessScore": 4
     },
     {
@@ -206,9 +175,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Review pilot impacts on capacity, resources, dependencies and delivery timescales.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 0
     },
     {
@@ -218,9 +185,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Identify cumulative impacts from running several rollout waves.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 0
     },
     {
@@ -230,9 +195,7 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Confirm which impacts could affect service readiness or business continuity.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 0
     },
     {
@@ -242,9 +205,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Update delivery plans using service-specific impact information.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 1
     },
     {
@@ -254,9 +215,7 @@
       "lens": "Planning & Risk",
       "category": "Design",
       "action": "S Assign owners and mitigations to significant impacts and dependencies.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 1
     },
     {
@@ -266,9 +225,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use impact evidence to sequence rollout areas realistically.",
-      "outcomeIds": [
-        "CI_O1"
-      ],
+      "outcomeIds": ["CI_O1"],
       "readinessScore": 1
     },
     {
@@ -278,9 +235,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Implement agreed mitigations before each service enters rollout.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 2
     },
     {
@@ -290,9 +245,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Monitor capacity, resources and dependencies throughout delivery.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 2
     },
     {
@@ -302,9 +255,7 @@
       "lens": "Planning & Risk",
       "category": "Governance",
       "action": "S Escalate impacts that threaten readiness and adoption.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 2
     },
     {
@@ -314,9 +265,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Review whether planned mitigations are working across rollout areas.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 3
     },
     {
@@ -326,9 +275,7 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Adjust resourcing, sequencing or scope where impacts are greater than expected.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 3
     },
     {
@@ -338,9 +285,7 @@
       "lens": "Planning & Risk",
       "category": "Communication",
       "action": "S Share planning learning with teams preparing for later waves.",
-      "outcomeIds": [
-        "CI_O2"
-      ],
+      "outcomeIds": ["CI_O2"],
       "readinessScore": 3
     },
     {
@@ -350,9 +295,7 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Build impact review into routine portfolio and workforce planning.",
-      "outcomeIds": [
-        "CI_O3"
-      ],
+      "outcomeIds": ["CI_O3"],
       "readinessScore": 4
     },
     {
@@ -362,9 +305,7 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use cross-wave evidence to improve capacity assumptions and controls.",
-      "outcomeIds": [
-        "CI_O3"
-      ],
+      "outcomeIds": ["CI_O3"],
       "readinessScore": 4
     },
     {
@@ -374,10 +315,28 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Anticipate cumulative impacts before approving further scale-up.",
-      "outcomeIds": [
-        "CI_O3"
-      ],
+      "outcomeIds": ["CI_O3"],
       "readinessScore": 4
+    },
+    {
+      "id": "change_impact-new-1796211084372-tppd2s",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "People Experience & Culture",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "change_impact-new-1796211091519-uunwz7",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
     }
   ]
 }

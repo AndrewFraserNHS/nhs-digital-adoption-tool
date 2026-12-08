@@ -1,0 +1,218 @@
+{
+  "component": {
+    "id": "BENEFITS",
+    "name": "Benefit Management"
+  },
+  "outcomes": [
+    {
+      "id": "BEN_O1",
+      "name": "Benefits and disbenefits have been identified and defined"
+    },
+    {
+      "id": "BEN_O2",
+      "name": "Benefits are actively managed and monitored"
+    }
+  ],
+  "actions": [
+    {
+      "id": "benefits-0",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Review benefits and disbenefits achieved during the pilot against original measures and baselines.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefits-1",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Identify which benefits can realistically be repeated in other services.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefits-2",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Confirm the process and behaviour changes required to realise each benefit.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefits-3",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Design",
+      "action": "S Update benefit measures using pilot evidence and service-level learning.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefits-4",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Design",
+      "action": "S Define consistent measures and acceptable local variations for rollout areas.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefits-5",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Governance",
+      "action": "S Agree benefit owners and baselines before each service starts rollout.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefits-6",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Measurement & Evaluation",
+      "action": "S Track benefits from the start of each rollout wave.",
+      "outcomeIds": ["BEN_O2"],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefits-7",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Check that required process changes are being applied in practice.",
+      "outcomeIds": ["BEN_O2"],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefits-8",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Provide support where adoption is not translating into expected benefits.",
+      "outcomeIds": ["BEN_O2"],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefits-15",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Design",
+      "action": "S Review the pilot benefits plan, assumptions, dependencies and risks.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefits-16",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Analysis & Insight",
+      "action": "S Identify benefits requiring new baselines or owners for wider rollout.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefits-17",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Risk Management",
+      "action": "S Confirm balancing measures to detect displaced workload or unintended effects.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefits-18",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Design",
+      "action": "S Update the benefits plan for each rollout wave and service.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefits-19",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Analysis & Insight",
+      "action": "S Assign owners, measures, baselines, dependencies and review dates.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefits-20",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Agree how benefits evidence will inform rollout and investment decisions.",
+      "outcomeIds": ["BEN_O1"],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefits-21",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Collect benefit data and report progress through governance.",
+      "outcomeIds": ["BEN_O2"],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefits-22",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Engagement",
+      "action": "S Manage dependencies and risks that could delay or reduce benefits.",
+      "outcomeIds": ["BEN_O2"],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefits-23",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Escalate gaps in data quality, ownership or delivery action.",
+      "outcomeIds": ["BEN_O2"],
+      "readinessScore": 2
+    },
+    {
+      "id": "management-benefits-new-1796211056596-jbcc0w",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Process & Sustainment",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    },
+    {
+      "id": "management-benefits-new-1796211063420-pni7v7",
+      "fromStatus": "Thriving",
+      "toStatus": "Thriving",
+      "lens": "Planning & Risk",
+      "category": "Reinforcement",
+      "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
+      "outcomeIds": [],
+      "readinessScore": 5
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 import { describe, expect, it } from 'vitest';
 
+import benefitRealisationActions from '../data/component-actions/benefit-realisation-actions.json';
+import benefitRealisationActionsPathway2 from '../data/component-actions/benefit-realisation-actions-pathway2.json';
+import benefitRealisationActionsPathway3 from '../data/component-actions/benefit-realisation-actions-pathway3.json';
 import benefitsActions from '../data/component-actions/benefits-actions.json';
+import benefitsActionsPathway2 from '../data/component-actions/benefits-actions-pathway2.json';
+import benefitsActionsPathway3 from '../data/component-actions/benefits-actions-pathway3.json';
 import capabilityActions from '../data/component-actions/capability-and-confidence-actions.json';
 import caseForChangeActions from '../data/component-actions/case-for-change-actions.json';
 import changeAdoptionActions from '../data/component-actions/change-adoption-actions.json';
@@ -39,6 +44,18 @@ const PATHWAY_1_SOURCES: Record<string, { actions: { id: string; category?: stri
   transfer_bau: transferBauActions,
 };
 
+const BENEFIT_ACTION_SOURCES: Record<
+  string,
+  { actions: { id: string; outcomeIds?: string[] }[]; outcomes: { id: string }[] }
+> = {
+  'benefits-pathway-1': benefitsActions,
+  'benefits-pathway-2': benefitsActionsPathway2,
+  'benefits-pathway-3': benefitsActionsPathway3,
+  'benefit-realisation-pathway-1': benefitRealisationActions,
+  'benefit-realisation-pathway-2': benefitRealisationActionsPathway2,
+  'benefit-realisation-pathway-3': benefitRealisationActionsPathway3,
+};
+
 describe('Bundled component-actions data quality (Pathway 1)', () => {
   it.each(Object.entries(PATHWAY_1_SOURCES))(
     'SHOULD give every action in %s a non-empty, recognised category',
@@ -55,6 +72,24 @@ describe('Bundled component-actions data quality (Pathway 1)', () => {
 
       expect(missing.map((action) => action.id)).toEqual([]);
       expect(unrecognised.map((action) => action.id)).toEqual([]);
+    }
+  );
+});
+
+describe('Bundled benefits outcome links', () => {
+  it.each(Object.entries(BENEFIT_ACTION_SOURCES))(
+    'SHOULD link every action in %s to a defined outcome',
+    (_componentId, source) => {
+      const outcomeIds = new Set(source.outcomes.map((outcome) => outcome.id));
+      const unlinked = source.actions.filter((action) => !action.outcomeIds?.length);
+      const invalidLinks = source.actions.flatMap((action) =>
+        (action.outcomeIds || [])
+          .filter((outcomeId) => !outcomeIds.has(outcomeId))
+          .map((outcomeId) => `${action.id}: ${outcomeId}`)
+      );
+
+      expect(unlinked.map((action) => action.id)).toEqual([]);
+      expect(invalidLinks).toEqual([]);
     }
   );
 });

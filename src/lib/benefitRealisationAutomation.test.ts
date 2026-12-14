@@ -4,7 +4,7 @@ import { syncBenefitRealisationDerivedContent } from './benefitRealisationAutoma
 import { initializeStore } from './adoptionState';
 
 describe('syncBenefitRealisationDerivedContent', () => {
-  it('SHOULD seed only top-band tracking actions and the realised outcome WHERE Benefit Realisation is synced', () => {
+  it('SHOULD seed updated readiness-level actions and the realised outcome WHERE Benefit Realisation is synced', () => {
     // arrange
     const store = initializeStore({
       currentDraft: {
@@ -24,13 +24,28 @@ describe('syncBenefitRealisationDerivedContent', () => {
     expect(
       planning.actions.some((action) => action.text.includes('Track benefit performance'))
     ).toBe(true);
-    expect(planning.actions.every((action) => (action.readinessScore ?? 0) >= 3)).toBe(true);
+    expect(
+      [...new Set(planning.actions.map((action) => action.readinessScore))].sort()
+    ).toEqual([0, 1, 2, 3, 4, 5]);
     expect(
       planning.actions.some((action) => action.id.startsWith('benefit-realisation-action:'))
     ).toBe(true);
     expect(nextStore.objectives.benefit_realisation.map((objective) => objective.id)).toContain(
       'benefit-realisation:outcome:o3'
     );
+    const dayToDayImprovements = nextStore.currentDraft.benefit_realisation[
+      'Process and Sustainment'
+    ].actions.find((action) =>
+      action.text.includes('Ask affected teams what improvements they expect')
+    );
+    expect(
+      nextStore.objectives.benefit_realisation
+        .find((objective) => objective.id === 'benefit-realisation:outcome:o3')
+        ?.linkedActions
+    ).toContainEqual({
+      lens: 'Process and Sustainment',
+      actionId: dayToDayImprovements?.id,
+    });
     expect(nextStore.currentDraft.benefits).toBeUndefined();
   });
 

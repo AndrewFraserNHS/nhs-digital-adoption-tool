@@ -44,6 +44,10 @@ describe('syncBenefitsDerivedContent', () => {
         action.text.includes('Capture initial ideas regarding expected benefits')
       )
     ).toBe(true);
-    expect(nextStore.objectives.benefits).toHaveLength(2);
+    expect(nextStore.objectives.benefits.map((objective) => objective.id)).toEqual([
+      'benefits:outcome:o1',
+      'benefits:outcome:o2',
+      'benefits:outcome:o3',
+    ]);
   });
 });

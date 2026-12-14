@@ -21,7 +21,9 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Compare benefit performance across services, roles and targeted recovery activities.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -31,7 +33,9 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Investigate where benefits are lower or different from expectations.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -41,7 +45,9 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "S Share effective practices that have improved benefit realisation.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -51,7 +57,9 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Embed benefits monitoring within routine operational performance management.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -61,7 +69,9 @@
       "lens": "Process & Sustainment",
       "category": "Implementation",
       "action": "S Use benefits evidence to prioritise further improvement activity.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -71,7 +81,9 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "S Review measures regularly to ensure sustained value is still being captured.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -81,7 +93,9 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Review benefits against targets and approved assumptions.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -91,7 +105,9 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Agree recovery actions where benefits are off track.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -101,7 +117,9 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use benefit results to prioritise future improvements.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -111,7 +129,9 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Transfer benefit ownership and reporting into business as usual.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -121,7 +141,9 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Anticipate and manage risks to sustained benefits.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -131,28 +153,257 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use long-term benefit trends to guide optimisation and future investment.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
-      "id": "benefits-new-1796211657250-dnihvw",
+      "id": "benefit_realisation-12",
       "fromStatus": "Thriving",
       "toStatus": "Thriving",
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
-      "outcomeIds": [],
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
       "readinessScore": 5
     },
     {
-      "id": "benefits-new-1796211663397-732bk9",
+      "id": "benefit_realisation-13",
       "fromStatus": "Thriving",
       "toStatus": "Thriving",
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
-      "outcomeIds": [],
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
       "readinessScore": 5
+    },
+    {
+      "id": "benefit_realisation-14",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Review existing benefit evidence to identify where live services are not seeing expected improvements.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-15",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Analysis & Insight",
+      "action": "S Check which measures, baselines and benefit owners are available for adoption recovery.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-16",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Dependency Management",
+      "action": "S Identify risks and dependencies that may be preventing benefits from being realised.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-17",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Engagement",
+      "action": "S Ask users which expected improvements are missing or inconsistent in live use.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-18",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Identify current workarounds or behaviours that may be limiting benefits.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-19",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Capture examples of negative impacts or additional workload to investigate.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-20",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Agree which unrealised benefits to prioritise and how improvement will be measured.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-21",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Confirm benefit owners, current baselines and review points for targeted recovery.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-22",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Agree how evidence will be used to prioritise recovery actions and support.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-23",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Engagement",
+      "action": "S Work with live teams to understand why expected benefits have not materialised.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-24",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Agree the changes in practice needed to recover priority benefits.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-25",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Testing & Validation",
+      "action": "S Plan how staff feedback will be used to test whether recovery actions help.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-26",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Start tracking priority benefits as targeted recovery actions are introduced.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-27",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Review early recovery results against baselines and agree changes where needed.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-28",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Report emerging benefits, unresolved risks and actions through existing governance.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-29",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Check whether teams are consistently using the improved ways of working.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-30",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Measurement & Evaluation",
+      "action": "S Gather user evidence of improvements and remaining unintended effects.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-31",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Adjust targeted support where recovery actions are not yet delivering benefits.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 2
     }
   ]
 }

@@ -195,7 +195,12 @@ function buildSteps(darkMode: boolean): Step[] {
             Realising Value. Each one builds on others, so working in this order gives later
             components something solid to stand on.
           </p>
-          <ComponentDependencyDiagram darkMode={darkMode} />
+          {/* <ComponentDependencyDiagram darkMode={darkMode} /> */}
+          <img
+            src={`${import.meta.env.BASE_URL}assets/DependencyTree.png`}
+            alt="The Dependency Tree diagram"
+            // className="w-full max-w-xl mx-auto rounded-md border border-slate-200"
+          />
         </div>
       ),
     },

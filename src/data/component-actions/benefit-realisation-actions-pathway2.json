@@ -21,7 +21,9 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Compare achieved benefits between services, staff groups and rollout phases.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -31,7 +33,9 @@
       "lens": "Process & Sustainment",
       "category": "Measurement & Evaluation",
       "action": "S Investigate where benefits are lower or different from expectations.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -41,7 +45,9 @@
       "lens": "Process & Sustainment",
       "category": "Communication",
       "action": "S Share effective practices that have improved benefit realisation.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -51,7 +57,9 @@
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Embed benefits monitoring within routine operational performance management.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -61,7 +69,9 @@
       "lens": "Process & Sustainment",
       "category": "Implementation",
       "action": "S Use benefits evidence to prioritise further improvement activity.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -71,7 +81,9 @@
       "lens": "Process & Sustainment",
       "category": "Analysis & Insight",
       "action": "S Review measures regularly to ensure sustained value is still being captured.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -81,7 +93,9 @@
       "lens": "Planning & Risk",
       "category": "Analysis & Insight",
       "action": "S Review benefits against targets and approved assumptions.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -91,7 +105,9 @@
       "lens": "Planning & Risk",
       "category": "Measurement & Evaluation",
       "action": "S Agree recovery actions where benefits are off track.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -101,7 +117,9 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use benefit results to change future rollout phases, support or scope where needed.",
-      "outcomeIds": ["BEN_O2"],
+      "outcomeIds": [
+        "BEN_O2"
+      ],
       "readinessScore": 3
     },
     {
@@ -111,7 +129,9 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Transfer benefit ownership and reporting into business as usual.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -121,7 +141,9 @@
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Anticipate and manage risks to sustained benefits.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
@@ -131,28 +153,258 @@
       "lens": "Planning & Risk",
       "category": "Implementation",
       "action": "S Use long-term benefit trends to guide optimisation and future investment.",
-      "outcomeIds": ["BEN_O3"],
+      "outcomeIds": [
+        "BEN_O3"
+      ],
       "readinessScore": 4
     },
     {
-      "id": "benefits-new-1796211056596-jbcc0w",
+      "id": "benefit_realisation-12",
       "fromStatus": "Thriving",
       "toStatus": "Thriving",
       "lens": "Process & Sustainment",
       "category": "Reinforcement",
       "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
-      "outcomeIds": [],
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
       "readinessScore": 5
     },
     {
-      "id": "benefits-new-1796211063420-pni7v7",
+      "id": "benefit_realisation-13",
       "fromStatus": "Thriving",
       "toStatus": "Thriving",
       "lens": "Planning & Risk",
       "category": "Reinforcement",
       "action": "S Continuously review and refine the component using user feedback, adoption insights and emerging needs to ensure it remains effective, relevant and sustainable.",
-      "outcomeIds": [],
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
       "readinessScore": 5
+    },
+    {
+      "id": "benefit_realisation-14",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Review which benefits were demonstrated in the pilot and which still need evidence during wider rollout.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-15",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Analysis & Insight",
+      "action": "S Check existing baselines, benefit owners and assumptions before extending the change to other services.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-16",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Planning & Risk",
+      "category": "Risk Management",
+      "action": "S Identify risks to reproducing pilot benefits at greater scale, including local dependencies.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-17",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Engagement",
+      "action": "S Ask pilot teams which changes in practice made the biggest difference to outcomes.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-18",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Identify what new services need to do differently to achieve the pilot benefits.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-19",
+      "fromStatus": "Not Started",
+      "toStatus": "Emerging",
+      "lens": "Process & Sustainment",
+      "category": "Analysis & Insight",
+      "action": "S Capture early concerns about extra workload or unintended effects in new settings.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 0
+    },
+    {
+      "id": "benefit_realisation-20",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Engagement",
+      "action": "S Check with receiving teams whether the pilot benefits are relevant to their service.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-21",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Engagement",
+      "action": "S Agree how teams will provide feedback on whether expected improvements are appearing.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-22",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Identify what support is needed locally to put new ways of working into practice and achieve the expected benefits.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-23",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Agree benefit measures and starting positions for each rollout service or wave.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-24",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Confirm benefit owners and when results will be reviewed during rollout.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-25",
+      "fromStatus": "Emerging",
+      "toStatus": "Developing",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Agree how benefit evidence will inform decisions about the next rollout phase.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 1
+    },
+    {
+      "id": "benefit_realisation-26",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Collect early benefit results for each rollout wave and compare them with the agreed baseline.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-27",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Measurement & Evaluation",
+      "action": "S Review variations in early results and agree corrective actions with benefit owners.",
+      "outcomeIds": [
+        "BEN_O2",
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-28",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Planning & Risk",
+      "category": "Governance",
+      "action": "S Report early benefit evidence and risks through rollout governance.",
+      "outcomeIds": [
+        "BEN_O2"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-29",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Implementation",
+      "action": "S Check whether new teams are adopting the practices that delivered benefits in the pilot.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-30",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Measurement & Evaluation",
+      "action": "S Gather examples of improvements and unintended effects from each rollout wave.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 2
+    },
+    {
+      "id": "benefit_realisation-31",
+      "fromStatus": "Developing",
+      "toStatus": "Embedding",
+      "lens": "Process & Sustainment",
+      "category": "Training & Learning",
+      "action": "S Adapt training or local processes where early benefits are not being achieved.",
+      "outcomeIds": [
+        "BEN_O3"
+      ],
+      "readinessScore": 2
     }
   ]
 }
